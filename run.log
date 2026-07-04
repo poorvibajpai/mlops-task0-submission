@@ -1,0 +1,8 @@
+2026-07-04 04:38:23,249 [INFO] Job start
+2026-07-04 04:38:23,250 [INFO] Config loaded + validated (seed=42, window=5, version=v1)
+2026-07-04 04:38:23,260 [INFO] Rows loaded: 10000
+2026-07-04 04:38:23,260 [INFO] Processing step: computing rolling mean on 'close' (window=5)
+2026-07-04 04:38:23,262 [INFO] Processing step: generating binary signal (close > rolling_mean)
+2026-07-04 04:38:23,264 [INFO] First 4 row(s) have no rolling mean (window warm-up) and are excluded from signal_rate calculation
+2026-07-04 04:38:23,264 [INFO] Metrics summary: rows_processed=10000, signal_rate=0.4991, latency_ms=15
+2026-07-04 04:38:23,265 [INFO] Job end: status=success
